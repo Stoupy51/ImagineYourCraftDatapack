@@ -1,0 +1,44 @@
+{
+	"type": "minecraft:blasting",
+	"ingredient": "minecraft:furnace",
+	"result": {
+		"id": "minecraft:recovery_compass",
+		"count": 1,
+		"components": {
+			"minecraft:custom_data": {
+				"smithed": {
+					"dict": {
+						"sapphire": {
+							"sapphire": true
+						}
+					},
+					"id": "iyc:sapphire",
+					"origin": "iyc",
+					"ignore": {
+						"functionality": true,
+						"crafting": true
+					}
+				},
+				"iyc": {
+					"sapphire": true
+				}
+			},
+			"minecraft:item_model": "iyc:sapphire",
+			"minecraft:item_name": {
+				"text": "Sapphire"
+			},
+			"minecraft:lore": [
+				[
+					{
+						"text": "ImagineYourCraft",
+						"italic": false,
+						"color": "white",
+						"font": "iyc:tooltip"
+					}
+				]
+			]
+		}
+	},
+	"experience": 0.6,
+	"cookingtime": 200
+}

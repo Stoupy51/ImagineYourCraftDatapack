@@ -3,8 +3,8 @@
 id: "iyc"
 name: "ImagineYourCraft"
 author: "Stoupy51"
-version: "0.1.0"
-minecraft: "26.3"
+version: "0.1.1"
+minecraft: "26.4"
 
 # Some directories
 directory: "."
@@ -63,7 +63,7 @@ pipeline:
 # Generic dict which holds extra information usable by plugins
 meta:
     # Versions of Minecraft the pack supports, from the oldest to the newest
-    mc_supports: ["26.3", "infinite"]
+    mc_supports: ["26.4", "infinite"]
 
     # Model resolver configuration for caching models
     model_resolver:
@@ -89,3 +89,4 @@ meta:
             cache_pages: true
             json_dump_path: "debug_manual.json"
             first_page_text: [{"text":"This manual is very interactive and will guide you through the different items and blocks available in the datapack!", "color":"#505050"}]
+

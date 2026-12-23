@@ -1,0 +1,9 @@
+{
+	"category": "smithed.crafter:crafter",
+	"slots": {
+		"grid_0_0": {"source": {"type": "unjank:item","item": {}}},
+		"grid_0_1": {"source": {"type": "unjank:item","item": {}}},
+		"grid_0_2": {"source": {"type": "unjank:item","item": {}}},
+		"result": {"source": {"type": "unjank:loot","loot": ["iyc:i/red_bull"]},"count": 1}
+	}
+}

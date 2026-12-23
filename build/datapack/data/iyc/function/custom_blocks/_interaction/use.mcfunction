@@ -7,22 +7,22 @@
 #
 
 data remove entity @s interaction
-execute if entity @s[tag=iyc.oak_stool] run return run function iyc:custom_blocks/oak_stool/sit
-execute if entity @s[tag=iyc.birch_stool] run return run function iyc:custom_blocks/birch_stool/sit
-execute if entity @s[tag=iyc.cobblestone_stool] run return run function iyc:custom_blocks/cobblestone_stool/sit
-execute if entity @s[tag=iyc.stone_stool] run return run function iyc:custom_blocks/stone_stool/sit
-execute if entity @s[tag=iyc.oak_high_stool] run return run function iyc:custom_blocks/oak_high_stool/sit
-execute if entity @s[tag=iyc.birch_high_stool] run return run function iyc:custom_blocks/birch_high_stool/sit
-execute if entity @s[tag=iyc.cobblestone_high_stool] run return run function iyc:custom_blocks/cobblestone_high_stool/sit
-execute if entity @s[tag=iyc.stone_high_stool] run return run function iyc:custom_blocks/stone_high_stool/sit
-execute if entity @s[tag=iyc.oak_bench] run return run function iyc:custom_blocks/oak_bench/sit
-execute if entity @s[tag=iyc.birch_bench] run return run function iyc:custom_blocks/birch_bench/sit
-execute if entity @s[tag=iyc.cobblestone_bench] run return run function iyc:custom_blocks/cobblestone_bench/sit
-execute if entity @s[tag=iyc.stone_bench] run return run function iyc:custom_blocks/stone_bench/sit
-execute if entity @s[tag=iyc.oak_chair] run return run function iyc:custom_blocks/oak_chair/sit
-execute if entity @s[tag=iyc.birch_chair] run return run function iyc:custom_blocks/birch_chair/sit
-execute if entity @s[tag=iyc.cobblestone_chair] run return run function iyc:custom_blocks/cobblestone_chair/sit
-execute if entity @s[tag=iyc.stone_chair] run return run function iyc:custom_blocks/stone_chair/sit
+execute if entity @s[tag=iyc.oak_stool] run function iyc:custom_blocks/oak_stool/sit
+execute if entity @s[tag=iyc.birch_stool] run function iyc:custom_blocks/birch_stool/sit
+execute if entity @s[tag=iyc.cobblestone_stool] run function iyc:custom_blocks/cobblestone_stool/sit
+execute if entity @s[tag=iyc.stone_stool] run function iyc:custom_blocks/stone_stool/sit
+execute if entity @s[tag=iyc.oak_high_stool] run function iyc:custom_blocks/oak_high_stool/sit
+execute if entity @s[tag=iyc.birch_high_stool] run function iyc:custom_blocks/birch_high_stool/sit
+execute if entity @s[tag=iyc.cobblestone_high_stool] run function iyc:custom_blocks/cobblestone_high_stool/sit
+execute if entity @s[tag=iyc.stone_high_stool] run function iyc:custom_blocks/stone_high_stool/sit
+execute if entity @s[tag=iyc.oak_bench] run function iyc:custom_blocks/oak_bench/sit
+execute if entity @s[tag=iyc.birch_bench] run function iyc:custom_blocks/birch_bench/sit
+execute if entity @s[tag=iyc.cobblestone_bench] run function iyc:custom_blocks/cobblestone_bench/sit
+execute if entity @s[tag=iyc.stone_bench] run function iyc:custom_blocks/stone_bench/sit
+execute if entity @s[tag=iyc.oak_chair] run function iyc:custom_blocks/oak_chair/sit
+execute if entity @s[tag=iyc.birch_chair] run function iyc:custom_blocks/birch_chair/sit
+execute if entity @s[tag=iyc.cobblestone_chair] run function iyc:custom_blocks/cobblestone_chair/sit
+execute if entity @s[tag=iyc.stone_chair] run function iyc:custom_blocks/stone_chair/sit
 
 execute if entity @s[tag=iyc.white_lamp] if items entity @p[tag=iyc.user] weapon.mainhand minecraft:flint_and_steel align xyz positioned ~0.5 ~0.5 ~0.5 run return run function iyc:interaction/light {lit:"white_lit_lamp"}
 execute if entity @s[tag=iyc.orange_lamp] if items entity @p[tag=iyc.user] weapon.mainhand minecraft:flint_and_steel align xyz positioned ~0.5 ~0.5 ~0.5 run return run function iyc:interaction/light {lit:"orange_lit_lamp"}

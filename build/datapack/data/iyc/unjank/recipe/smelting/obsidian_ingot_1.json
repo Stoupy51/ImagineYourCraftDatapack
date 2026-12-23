@@ -1,0 +1,7 @@
+{
+	"category": "furnace_nbt_recipes:smelting",
+	"slots": {
+		"input": {"source": {"type": "unjank:item","item": {"id": "obsidian","count": 1}}},
+		"result": {"source": {"type": "unjank:loot","loot": ["iyc:i/obsidian_ingot"]},"count": 1}
+	}
+}

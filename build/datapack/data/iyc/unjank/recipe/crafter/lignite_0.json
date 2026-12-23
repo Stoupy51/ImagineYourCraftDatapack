@@ -1,0 +1,7 @@
+{
+	"category": "smithed.crafter:crafter",
+	"slots": {
+		"grid_0_0": {"source": {"type": "unjank:loot","loot": ["iyc:i/lignite_block"]}},
+		"result": {"source": {"type": "unjank:loot","loot": ["iyc:i/lignite"]},"count": 9}
+	}
+}

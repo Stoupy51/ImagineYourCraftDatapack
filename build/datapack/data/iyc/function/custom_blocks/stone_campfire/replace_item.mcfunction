@@ -1,13 +1,16 @@
 
 #> iyc:custom_blocks/stone_campfire/replace_item
 #
-# @executed	as @n[type=item,nbt={Item:{id:"minecraft:campfire"}},distance=..1]
+# @executed	as @e[type=item,tag=iyc.drop,distance=..16]
 #
-# @within	iyc:custom_blocks/stone_campfire/destroy [ as @n[type=item,nbt={Item:{id:"minecraft:campfire"}},distance=..1] ]
+# @within	iyc:custom_blocks/stone_campfire/destroy [ as @e[type=item,tag=iyc.drop,distance=..16] ]
 #			iyc:custom_blocks/stone_campfire/foreign_drop
 #
 
+# The item destroy found or summoned for this block
+tag @s remove iyc.drop
+
 # Replace the item with the custom one
-data modify entity @s Item.components set from storage iyc:items all.stone_campfire.components
 data modify entity @s Item.id set from storage iyc:items all.stone_campfire.id
+data modify entity @s Item.components set from storage iyc:items all.stone_campfire.components
 

@@ -8,7 +8,8 @@
 #
 
 # Replace the item with the custom one
-execute as @n[type=item,nbt={Item:{id:"minecraft:ochre_froglight"}},distance=..1] run function iyc:custom_blocks/jungle_wood_lantern/replace_item
+function iyc:custom_blocks/_drop/find {host:"minecraft:ochre_froglight"}
+execute as @e[type=item,tag=iyc.drop,distance=..16] run function iyc:custom_blocks/jungle_wood_lantern/replace_item
 
 # Decrease count scores
 scoreboard players remove #total_custom_blocks iyc.data 1

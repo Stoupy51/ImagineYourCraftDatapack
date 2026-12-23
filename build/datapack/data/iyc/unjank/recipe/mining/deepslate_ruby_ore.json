@@ -1,0 +1,8 @@
+{
+	"category": "stewbeet:mining",
+	"slots": {
+		"input": {"source": {"type": "unjank:loot","loot": ["iyc:i/deepslate_ruby_ore"]}},
+		"context": {"source": {"type": "unjank:item","item": {"id": "minecraft:iron_pickaxe","components": {"minecraft:lore": [{"text": "Without Silk Touch","color": "gray","italic": false},{"text": "Base drops","color": "gray","italic": false,"extra": [{"text": ": ","color": "aqua","extra": ["1"]}]}]}}}},
+		"result": {"source": {"type": "unjank:loot","loot": ["iyc:i/ruby"]},"count": 1}
+	}
+}

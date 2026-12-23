@@ -1,0 +1,10 @@
+{
+	"category": "smithed.crafter:crafter",
+	"slots": {
+		"grid_0_0": {"source": {"type": "unjank:loot","loot": ["iyc:i/chainmail"]}},
+		"grid_0_2": {"source": {"type": "unjank:loot","loot": ["iyc:i/chainmail"]}},
+		"grid_1_0": {"source": {"type": "unjank:loot","loot": ["iyc:i/chainmail"]}},
+		"grid_1_2": {"source": {"type": "unjank:loot","loot": ["iyc:i/chainmail"]}},
+		"result": {"source": {"type": "unjank:item","item": {"id": "chainmail_boots","count": 1}},"count": 1}
+	}
+}

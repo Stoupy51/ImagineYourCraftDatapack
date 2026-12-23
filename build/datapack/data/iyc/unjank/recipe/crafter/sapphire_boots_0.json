@@ -1,0 +1,10 @@
+{
+	"category": "smithed.crafter:crafter",
+	"slots": {
+		"grid_0_0": {"source": {"type": "unjank:loot","loot": ["iyc:i/sapphire"]}},
+		"grid_0_2": {"source": {"type": "unjank:loot","loot": ["iyc:i/sapphire"]}},
+		"grid_1_0": {"source": {"type": "unjank:loot","loot": ["iyc:i/sapphire"]}},
+		"grid_1_2": {"source": {"type": "unjank:loot","loot": ["iyc:i/sapphire"]}},
+		"result": {"source": {"type": "unjank:loot","loot": ["iyc:i/sapphire_boots"]},"count": 1}
+	}
+}

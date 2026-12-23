@@ -1,0 +1,7 @@
+{
+	"category": "simplenergy:pulverizer",
+	"slots": {
+		"input": {"source": {"type": "unjank:loot","loot": ["iyc:i/steel_ingot"]}},
+		"result": {"source": {"type": "unjank:loot","loot": ["iyc:i/steel_dust"]},"count": 1}
+	}
+}

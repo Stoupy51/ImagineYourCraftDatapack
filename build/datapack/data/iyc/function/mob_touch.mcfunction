@@ -3,7 +3,7 @@
 #
 # @executed	as @e[type=!player] & at @s
 #
-# @within	iyc:v0.1.0/tick [ as @e[type=!player] & at @s ]
+# @within	iyc:v0.1.1/tick [ as @e[type=!player] & at @s ]
 #
 
 execute if block ~ ~ ~ minecraft:tripwire run return run function iyc:flowers/touch

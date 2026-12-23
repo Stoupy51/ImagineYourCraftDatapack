@@ -1,7 +1,7 @@
 
 #> iyc:custom_blocks/hops_seeds/is_fully_grown
 #
-# @executed	as @n[type=item,nbt={Item:{id:"minecraft:wheat"}},distance=..1]
+# @executed	as @e[type=item,tag=iyc.drop,distance=..16]
 #
 # @within	iyc:custom_blocks/hops_seeds/replace_item
 #

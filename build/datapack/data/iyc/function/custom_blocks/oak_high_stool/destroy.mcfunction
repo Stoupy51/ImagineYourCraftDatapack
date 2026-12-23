@@ -18,7 +18,8 @@ kill @s
 # Break feedback, the item, and the interaction gone
 particle minecraft:item{item:{id:"minecraft:furnace",components:{"minecraft:item_model":"iyc:oak_high_stool"}}} ~ ~ ~ 0.25 0.25 0.25 0.1 30
 playsound minecraft:block.wood.break block @a ~ ~ ~ 1.0
-execute unless score #no_drop iyc.data matches 1 run loot spawn ~ ~ ~ loot iyc:i/oak_high_stool
+execute unless score #no_drop iyc.data matches 1 run summon item ~ ~ ~ {Item:{id:"minecraft:stone"},Tags:["iyc.drop"]}
+execute as @e[type=item,tag=iyc.drop,distance=..0.01] run function iyc:custom_blocks/oak_high_stool/replace_item
 execute positioned ~ ~-0.5 ~ run kill @e[type=interaction,tag=iyc.interaction,distance=..0.01]
 kill @e[type=item_display,tag=iyc.seat,distance=..0.6]
 

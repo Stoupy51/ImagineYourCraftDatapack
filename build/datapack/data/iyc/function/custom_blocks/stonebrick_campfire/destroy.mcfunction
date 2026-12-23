@@ -10,7 +10,8 @@
 execute as @n[type=item,nbt={Item:{id:"minecraft:charcoal"}},distance=..1] run function iyc:custom_blocks/stonebrick_campfire/foreign_drop
 
 # Replace the item with the custom one
-execute as @n[type=item,nbt={Item:{id:"minecraft:campfire"}},distance=..1] run function iyc:custom_blocks/stonebrick_campfire/replace_item
+function iyc:custom_blocks/_drop/find {host:"minecraft:campfire"}
+execute as @e[type=item,tag=iyc.drop,distance=..16] run function iyc:custom_blocks/stonebrick_campfire/replace_item
 
 # Decrease count scores
 scoreboard players remove #total_custom_blocks iyc.data 1

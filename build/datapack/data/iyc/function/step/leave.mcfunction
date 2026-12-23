@@ -3,7 +3,7 @@
 #
 # @executed	at @s
 #
-# @within	iyc:v0.1.0/tick [ at @s ]
+# @within	iyc:v0.1.1/tick [ at @s ]
 #
 
 attribute @s minecraft:step_height modifier remove iyc:step

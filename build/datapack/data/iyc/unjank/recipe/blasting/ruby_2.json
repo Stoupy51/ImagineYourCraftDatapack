@@ -1,0 +1,7 @@
+{
+	"category": "furnace_nbt_recipes:blasting",
+	"slots": {
+		"input": {"source": {"type": "unjank:loot","loot": ["iyc:i/ruby_ore"]}},
+		"result": {"source": {"type": "unjank:loot","loot": ["iyc:i/ruby"]},"count": 1}
+	}
+}

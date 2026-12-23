@@ -1,0 +1,44 @@
+{
+	"type": "minecraft:blasting",
+	"ingredient": "minecraft:furnace",
+	"result": {
+		"id": "minecraft:recovery_compass",
+		"count": 1,
+		"components": {
+			"minecraft:custom_data": {
+				"smithed": {
+					"dict": {
+						"topaz": {
+							"topaz": true
+						}
+					},
+					"id": "iyc:topaz",
+					"origin": "iyc",
+					"ignore": {
+						"functionality": true,
+						"crafting": true
+					}
+				},
+				"iyc": {
+					"topaz": true
+				}
+			},
+			"minecraft:item_model": "iyc:topaz",
+			"minecraft:item_name": {
+				"text": "Topaz"
+			},
+			"minecraft:lore": [
+				[
+					{
+						"text": "ImagineYourCraft",
+						"italic": false,
+						"color": "white",
+						"font": "iyc:tooltip"
+					}
+				]
+			]
+		}
+	},
+	"experience": 0.6,
+	"cookingtime": 200
+}

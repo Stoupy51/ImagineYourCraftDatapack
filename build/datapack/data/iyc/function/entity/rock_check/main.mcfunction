@@ -3,7 +3,7 @@
 #
 # @executed	as @e[type=snowball,tag=!iyc.rock_checked]
 #
-# @within	iyc:v0.1.0/tick [ as @e[type=snowball,tag=!iyc.rock_checked] ]
+# @within	iyc:v0.1.1/tick [ as @e[type=snowball,tag=!iyc.rock_checked] ]
 #
 
 # Add tag to prevent function from running again

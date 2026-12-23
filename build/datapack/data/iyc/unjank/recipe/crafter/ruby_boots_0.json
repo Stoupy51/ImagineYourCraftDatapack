@@ -1,0 +1,10 @@
+{
+	"category": "smithed.crafter:crafter",
+	"slots": {
+		"grid_0_0": {"source": {"type": "unjank:loot","loot": ["iyc:i/ruby"]}},
+		"grid_0_2": {"source": {"type": "unjank:loot","loot": ["iyc:i/ruby"]}},
+		"grid_1_0": {"source": {"type": "unjank:loot","loot": ["iyc:i/ruby"]}},
+		"grid_1_2": {"source": {"type": "unjank:loot","loot": ["iyc:i/ruby"]}},
+		"result": {"source": {"type": "unjank:loot","loot": ["iyc:i/ruby_boots"]},"count": 1}
+	}
+}

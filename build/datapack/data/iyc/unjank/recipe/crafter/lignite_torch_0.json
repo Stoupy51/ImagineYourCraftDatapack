@@ -1,0 +1,8 @@
+{
+	"category": "smithed.crafter:crafter",
+	"slots": {
+		"grid_0_0": {"source": {"type": "unjank:loot","loot": ["iyc:i/lignite"]}},
+		"grid_1_0": {"source": {"type": "unjank:loot","loot": ["iyc:i/steel_stick"]}},
+		"result": {"source": {"type": "unjank:loot","loot": ["iyc:i/lignite_torch"]},"count": 4}
+	}
+}

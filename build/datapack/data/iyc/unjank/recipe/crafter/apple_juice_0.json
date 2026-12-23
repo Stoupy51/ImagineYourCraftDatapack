@@ -1,0 +1,8 @@
+{
+	"category": "smithed.crafter:crafter",
+	"slots": {
+		"grid_0_0": {"source": {"type": "unjank:item","item": {}}},
+		"grid_0_1": {"source": {"type": "unjank:item","item": {"id": "apple","count": 1}}},
+		"result": {"source": {"type": "unjank:loot","loot": ["iyc:i/apple_juice"]},"count": 1}
+	}
+}

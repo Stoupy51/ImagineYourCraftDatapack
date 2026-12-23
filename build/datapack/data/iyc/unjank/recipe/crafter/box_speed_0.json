@@ -1,0 +1,8 @@
+{
+	"category": "smithed.crafter:crafter",
+	"slots": {
+		"grid_0_0": {"source": {"type": "unjank:item","item": {"id": "oak_planks","count": 1}}},
+		"grid_0_1": {"source": {"type": "unjank:loot","loot": ["iyc:i/sapphire"]}},
+		"result": {"source": {"type": "unjank:loot","loot": ["iyc:i/box_speed"]},"count": 1}
+	}
+}

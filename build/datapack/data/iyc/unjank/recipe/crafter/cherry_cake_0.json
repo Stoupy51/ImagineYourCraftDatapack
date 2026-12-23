@@ -1,0 +1,8 @@
+{
+	"category": "smithed.crafter:crafter",
+	"slots": {
+		"grid_0_0": {"source": {"type": "unjank:loot","loot": ["iyc:i/cherry"]}},
+		"grid_1_0": {"source": {"type": "unjank:item","item": {"id": "cake","count": 1}}},
+		"result": {"source": {"type": "unjank:loot","loot": ["iyc:i/cherry_cake"]},"count": 1}
+	}
+}

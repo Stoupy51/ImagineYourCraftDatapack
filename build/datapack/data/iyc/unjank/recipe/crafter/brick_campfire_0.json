@@ -1,0 +1,8 @@
+{
+	"category": "smithed.crafter:crafter",
+	"slots": {
+		"grid_0_0": {"source": {"type": "unjank:item","item": {"id": "bricks","count": 1}}},
+		"grid_0_1": {"source": {"type": "unjank:item","item": {"id": "flint_and_steel","count": 1}}},
+		"result": {"source": {"type": "unjank:loot","loot": ["iyc:i/brick_campfire"]},"count": 4}
+	}
+}

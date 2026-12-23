@@ -3,7 +3,7 @@
 #
 # @executed	as @e[tag=iyc.second] & at @s
 #
-# @within	iyc:v0.1.0/second [ as @e[tag=iyc.second] & at @s ]
+# @within	iyc:v0.1.1/second [ as @e[tag=iyc.second] & at @s ]
 #
 
 execute if entity @s[tag=iyc.black_smoke_effect_generator] run function iyc:custom_blocks/black_smoke_effect_generator/second

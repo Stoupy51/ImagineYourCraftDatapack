@@ -1,0 +1,12 @@
+{
+	"category": "smithed.crafter:crafter",
+	"slots": {
+		"grid_0_0": {"source": {"type": "unjank:loot","loot": ["iyc:i/reversed_oak_planks"]}},
+		"grid_1_0": {"source": {"type": "unjank:loot","loot": ["iyc:i/reversed_oak_planks"]}},
+		"grid_1_1": {"source": {"type": "unjank:loot","loot": ["iyc:i/reversed_oak_planks"]}},
+		"grid_2_0": {"source": {"type": "unjank:loot","loot": ["iyc:i/reversed_oak_planks"]}},
+		"grid_2_1": {"source": {"type": "unjank:loot","loot": ["iyc:i/reversed_oak_planks"]}},
+		"grid_2_2": {"source": {"type": "unjank:loot","loot": ["iyc:i/reversed_oak_planks"]}},
+		"result": {"source": {"type": "unjank:loot","loot": ["iyc:i/oak_reversed_planks_stairs"]},"count": 4}
+	}
+}

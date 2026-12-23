@@ -3,7 +3,7 @@
 #
 # @executed	as @e[type=item_display,tag=iyc.follow] & at @s
 #
-# @within	iyc:v0.1.0/second [ as @e[type=item_display,tag=iyc.follow] & at @s ]
+# @within	iyc:v0.1.1/second [ as @e[type=item_display,tag=iyc.follow] & at @s ]
 #
 
 execute if entity @s[tag=iyc.tree.stairs_1] run return run function iyc:shapes/stairs_1

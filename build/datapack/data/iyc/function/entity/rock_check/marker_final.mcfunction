@@ -3,7 +3,7 @@
 #
 # @executed	as @e[tag=iyc.rock_marker,predicate=!iyc:has_vehicle] & at @s & positioned ~ ~-0.5 ~
 #
-# @within	iyc:v0.1.0/tick [ as @e[tag=iyc.rock_marker,predicate=!iyc:has_vehicle] & at @s & positioned ~ ~-0.5 ~ ]
+# @within	iyc:v0.1.1/tick [ as @e[tag=iyc.rock_marker,predicate=!iyc:has_vehicle] & at @s & positioned ~ ~-0.5 ~ ]
 #
 
 # Tag the player who throwed the rock
@@ -12,7 +12,7 @@ data modify storage iyc:main Owner set from entity @s data.Owner
 execute as @a run function iyc:entity/rock_check/get_owner
 
 # Damage the closest entity (by owner or at the rock position if no owner found)
-execute as @p[tag=iyc.owner] run damage @e[type=#iyc:rock,tag=!smithed.strict,sort=nearest,limit=1,distance=..1.5,nbt=!{Invulnerable:1b}] 2.0 arrow by @s from @s
+execute as @p[tag=iyc.owner] run damage @e[type=#iyc:rock,tag=!iyc.owner,tag=!smithed.strict,sort=nearest,limit=1,distance=..1.5,nbt=!{Invulnerable:1b}] 2.0 arrow by @s from @s
 execute if score #success iyc.data matches 1 run damage @e[type=#iyc:rock,tag=!smithed.strict,sort=nearest,limit=1,distance=..1.5,nbt=!{Invulnerable:1b}] 2.0 arrow at ~ ~ ~
 
 # Remove owner tag

@@ -1,0 +1,10 @@
+{
+	"category": "smithed.crafter:crafter",
+	"slots": {
+		"grid_0_0": {"source": {"type": "unjank:loot","loot": ["iyc:i/adamantium_fragment"]}},
+		"grid_0_2": {"source": {"type": "unjank:loot","loot": ["iyc:i/adamantium_fragment"]}},
+		"grid_1_0": {"source": {"type": "unjank:loot","loot": ["iyc:i/adamantium_fragment"]}},
+		"grid_1_2": {"source": {"type": "unjank:loot","loot": ["iyc:i/adamantium_fragment"]}},
+		"result": {"source": {"type": "unjank:loot","loot": ["iyc:i/adamantium_boots"]},"count": 1}
+	}
+}

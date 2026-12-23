@@ -10,7 +10,8 @@
 execute unless entity @n[type=item,nbt={Item:{id:"minecraft:cobblestone_wall"}},distance=..1] if entity @p[distance=..8,gamemode=survival] run loot spawn ~ ~ ~ loot iyc:i/oak_log_wall
 
 # Replace the item with the custom one
-execute as @n[type=item,nbt={Item:{id:"minecraft:cobblestone_wall"}},distance=..1] run function iyc:custom_blocks/oak_log_wall/replace_item
+function iyc:custom_blocks/_drop/find {host:"minecraft:cobblestone_wall"}
+execute as @e[type=item,tag=iyc.drop,distance=..16] run function iyc:custom_blocks/oak_log_wall/replace_item
 
 # Decrease count scores
 scoreboard players remove #total_custom_blocks iyc.data 1

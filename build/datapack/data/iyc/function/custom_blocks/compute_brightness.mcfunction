@@ -234,7 +234,7 @@
 #			iyc:custom_blocks/blue_flower/place_secondary
 #			iyc:custom_blocks/white_flower/place_secondary
 #			iyc:custom_blocks/black_flower/place_secondary
-#			iyc:v0.1.1/second_5 [ as @e[type=item_display,tag=iyc.custom_block,sort=random,limit=50] & at @s ]
+#			iyc:v0.1.2/second_5 [ as @e[type=item_display,tag=iyc.custom_block,sort=random,limit=50] & at @s ]
 #
 
 # Reset light score

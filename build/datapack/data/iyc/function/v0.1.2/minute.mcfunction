@@ -1,7 +1,7 @@
 
-#> iyc:v0.1.1/minute
+#> iyc:v0.1.2/minute
 #
-# @within	iyc:v0.1.1/tick
+# @within	iyc:v0.1.2/tick
 #
 
 # Reset timer

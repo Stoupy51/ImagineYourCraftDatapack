@@ -3,7 +3,7 @@
 #
 # @executed	as @e[tag=iyc.rock_marker,predicate=!iyc:has_vehicle] & at @s & positioned ~ ~-0.5 ~
 #
-# @within	iyc:v0.1.1/tick [ as @e[tag=iyc.rock_marker,predicate=!iyc:has_vehicle] & at @s & positioned ~ ~-0.5 ~ ]
+# @within	iyc:v0.1.2/tick [ as @e[tag=iyc.rock_marker,predicate=!iyc:has_vehicle] & at @s & positioned ~ ~-0.5 ~ ]
 #
 
 # Tag the player who throwed the rock

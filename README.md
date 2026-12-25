@@ -1,6 +1,6 @@
 
 # ImagineYourCraftDatapack
-Attempt to recreate Minecraft's ImagineYourCraft mod with an advanced Datapack, for Minecraft 26.3.
+Attempt to recreate Minecraft's ImagineYourCraft mod with an advanced Datapack, for Minecraft 26.4.
 
 [FEATURES.md](FEATURES.md) lists every block, item and mechanic of the original mod and what the datapack does with it.
 

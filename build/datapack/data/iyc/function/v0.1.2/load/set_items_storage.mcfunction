@@ -1,7 +1,7 @@
 
-#> iyc:v0.1.1/load/set_items_storage
+#> iyc:v0.1.2/load/set_items_storage
 #
-# @within	iyc:v0.1.1/load/confirm_load
+# @within	iyc:v0.1.2/load/confirm_load
 #
 
 # Items storage

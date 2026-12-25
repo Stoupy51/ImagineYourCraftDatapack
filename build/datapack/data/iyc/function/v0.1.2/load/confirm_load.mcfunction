@@ -1,7 +1,7 @@
 
-#> iyc:v0.1.1/load/confirm_load
+#> iyc:v0.1.2/load/confirm_load
 #
-# @within	iyc:v0.1.1/load/valid_dependencies
+# @within	iyc:v0.1.2/load/valid_dependencies
 #
 
 # Create objectives for growing seeds
@@ -9,9 +9,9 @@ scoreboard objectives add iyc.growth_time dummy
 scoreboard objectives add iyc.growth_stage dummy
 
 # Confirm load
-tellraw @a[tag=convention.debug] {"text":"[Loaded ImagineYourCraft v0.1.1]","color":"green"}
+tellraw @a[tag=convention.debug] {"text":"[Loaded ImagineYourCraft v0.1.2]","color":"green"}
 scoreboard players set #iyc.loaded load.status 1
-function iyc:v0.1.1/load/set_items_storage
+function iyc:v0.1.2/load/set_items_storage
 
 # Hits of interaction blocks
 scoreboard objectives add iyc.hits dummy

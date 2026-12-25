@@ -3,7 +3,7 @@
 #
 # @executed	at @s
 #
-# @within	iyc:v0.1.1/tick [ at @s ]
+# @within	iyc:v0.1.2/tick [ at @s ]
 #
 
 attribute @s minecraft:step_height modifier add iyc:step 0.5 add_value

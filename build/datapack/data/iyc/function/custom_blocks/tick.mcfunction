@@ -3,7 +3,7 @@
 #
 # @executed	as @e[tag=iyc.tick] & at @s
 #
-# @within	iyc:v0.1.1/tick [ as @e[tag=iyc.tick] & at @s ]
+# @within	iyc:v0.1.2/tick [ as @e[tag=iyc.tick] & at @s ]
 #
 
 execute if entity @s[tag=iyc.iron_furnace] run function iyc:custom_blocks/iron_furnace/tick

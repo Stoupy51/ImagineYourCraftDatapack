@@ -1,12 +1,12 @@
 
-#> iyc:v0.1.1/load/valid_dependencies
+#> iyc:v0.1.2/load/valid_dependencies
 #
-# @within	iyc:v0.1.1/load/secondary
-#			iyc:v0.1.1/load/valid_dependencies 1t replace [ scheduled ]
+# @within	iyc:v0.1.2/load/secondary
+#			iyc:v0.1.2/load/valid_dependencies 1t replace [ scheduled ]
 #
 
 # Waiting for a player to get the game version, but stop function if no player found
-execute unless entity @p run return run schedule function iyc:v0.1.1/load/valid_dependencies 1t replace
+execute unless entity @p run return run schedule function iyc:v0.1.2/load/valid_dependencies 1t replace
 execute store result score #game_version iyc.data run data get entity @p DataVersion
 
 # Check if the game version is supported
@@ -30,5 +30,5 @@ execute if score #dependency_error iyc.data matches 1 if score #smart_ore_genera
 execute if score #dependency_error iyc.data matches 1 if score #smart_ore_generation.major load.status matches 1 if score #smart_ore_generation.minor load.status matches 7 unless score #smart_ore_generation.patch load.status matches 5.. run tellraw @a {"text":"- [Smart Ore Generation (v1.7.5+)]","color":"gold","click_event":{"action":"open_url","url":"https://github.com/Stoupy51/SmartOreGeneration"}}
 
 # Load ImagineYourCraft
-execute if score #game_version iyc.data matches 1.. if score #mcload_error iyc.data matches 0 if score #dependency_error iyc.data matches 0 run function iyc:v0.1.1/load/confirm_load
+execute if score #game_version iyc.data matches 1.. if score #mcload_error iyc.data matches 0 if score #dependency_error iyc.data matches 0 run function iyc:v0.1.2/load/confirm_load
 

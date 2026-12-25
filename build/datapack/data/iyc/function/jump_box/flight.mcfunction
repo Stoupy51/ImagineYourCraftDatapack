@@ -3,7 +3,7 @@
 #
 # @executed	as @a[tag=iyc.launched]
 #
-# @within	iyc:v0.1.1/tick [ as @a[tag=iyc.launched] ]
+# @within	iyc:v0.1.2/tick [ as @a[tag=iyc.launched] ]
 #
 
 scoreboard players remove @s iyc.jump 1

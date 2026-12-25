@@ -4,9 +4,9 @@
 # @executed	as @e[type=item_display,tag=iyc.custom_block,distance=..0.1]
 #
 # @within	iyc:custom_blocks/_interaction/break [ as @e[type=item_display,tag=iyc.custom_block,distance=..0.1] ]
-#			iyc:v0.1.1/second [ as @e[type=#iyc:custom_blocks,tag=...,predicate=!iyc:advanced_check_vanilla_blocks] & at @s ]
-#			iyc:v0.1.1/tick_2 [ as @e[type=item_display,tag=...,predicate=!iyc:check_vanilla_blocks] & at @s ]
-#			iyc:v0.1.1/second_5 [ as @e[type=item_display,tag=iyc.custom_block,predicate=!iyc:advanced_check_vanilla_blocks] & at @s ]
+#			iyc:v0.1.2/second [ as @e[type=#iyc:custom_blocks,tag=...,predicate=!iyc:advanced_check_vanilla_blocks] & at @s ]
+#			iyc:v0.1.2/tick_2 [ as @e[type=item_display,tag=...,predicate=!iyc:check_vanilla_blocks] & at @s ]
+#			iyc:v0.1.2/second_5 [ as @e[type=item_display,tag=iyc.custom_block,predicate=!iyc:advanced_check_vanilla_blocks] & at @s ]
 #			iyc:calls/common_signals/custom_block_destroy [ as @e[tag=iyc.custom_block,dx=0,dy=0,dz=0] & at @s ]
 #
 

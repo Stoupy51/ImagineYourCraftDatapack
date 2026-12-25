@@ -1,7 +1,7 @@
 
-#> iyc:v0.1.1/load/check_dependencies
+#> iyc:v0.1.2/load/check_dependencies
 #
-# @within	iyc:v0.1.1/load/secondary
+# @within	iyc:v0.1.2/load/secondary
 #
 
 ## Check if ImagineYourCraft is loadable (dependencies)

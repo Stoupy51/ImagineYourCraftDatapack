@@ -3,7 +3,7 @@
 #
 # @executed	as @a[gamemode=!spectator] & at @s
 #
-# @within	iyc:v0.1.1/tick [ as @a[gamemode=!spectator] & at @s ]
+# @within	iyc:v0.1.2/tick [ as @a[gamemode=!spectator] & at @s ]
 #			iyc:mob_touch
 #
 

@@ -156,7 +156,7 @@ Modern saturation is hunger x modifier x 2. `ht_2` passes its modifier to nowher
 | Id | Original | Datapack | Status |
 |---|---|---|---|
 | `hops_crops` (`gl_1`) | Wheat-like crop on farmland, 8 stages. Fully grown: drops hops, and 1 time in 6 caffeine instead; not grown: hops seeds | `hops_seeds` growing seed on farmland with the 8 stage textures, harvest drops hops with a 1/6 chance of caffeine instead | Implemented |
-| Taurine from sugar cane, cola from wheat | Author notes | Common Signals item replacement (10 percent) | Extra (author notes) |
+| Taurine from sugar cane, cola from wheat | Author notes | Loot of the broken block: sugar cane, ripe wheat (10 percent) | Extra (author notes) |
 
 ## 10. Music discs (`hw_2`, sounds in `iyc/sounds/records/*.ogg` of the asset index)
 
@@ -421,9 +421,9 @@ Furniture (tables, little tables, seats, shelf) sits on a barrier and an interac
 | Obsidian and steel tools and armor | own tiers | Extra |
 | `helice_hat` | lowers gravity on the head | Extra |
 | `quiver`, `old_ruby`, `blank` | items without behaviour | Extra |
-| `rock` | throwable snowball dealing 2 damage, 5 percent from cobblestone drops | Extra (author notes) |
+| `rock` | throwable snowball dealing 2 damage, 5 percent when breaking stone or cobblestone | Extra (author notes) |
 | `box_speed` | speed effect when standing on it, from the unregistered `speedBox` texture | Extra |
-| Taurine, cola and caffeine drops | from sugar cane, wheat and hops items | Extra (author notes) |
+| Taurine, cola and caffeine drops | when breaking sugar cane, ripe wheat and hops | Extra (author notes) |
 | Lignite as fuel | burns longer than coal | Extra (author notes) |
 | Deepslate ore variants | 26.3 depth | Extra |
 

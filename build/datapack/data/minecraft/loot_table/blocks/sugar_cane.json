@@ -1,0 +1,31 @@
+{
+	"type": "minecraft:block",
+	"pools": [
+		{
+			"condition": {
+				"type": "minecraft:survives_explosion"
+			},
+			"entries": [
+				{
+					"type": "minecraft:alternatives",
+					"children": [
+						{
+							"type": "minecraft:loot_table",
+							"condition": {
+								"type": "minecraft:random_chance",
+								"chance": 0.1
+							},
+							"value": "iyc:i/taurine"
+						},
+						{
+							"type": "minecraft:item",
+							"name": "minecraft:sugar_cane"
+						}
+					]
+				}
+			],
+			"rolls": 1
+		}
+	],
+	"random_sequence": "minecraft:blocks/sugar_cane"
+}
